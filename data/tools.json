@@ -1131,7 +1131,7 @@
         "assets": [
           {
             "contentType": "application/zip",
-            "downloads": 0,
+            "downloads": 1,
             "name": "Partitura-1.1.1-arm64.zip",
             "size": 365575800,
             "url": "https://github.com/iamjason/partitura-site/releases/download/v1.1.1/Partitura-1.1.1-arm64.zip"
@@ -1163,7 +1163,7 @@
           "assets": [
             {
               "contentType": "application/zip",
-              "downloads": 0,
+              "downloads": 1,
               "name": "Partitura-1.1.1-arm64.zip",
               "size": 365575800,
               "url": "https://github.com/iamjason/partitura-site/releases/download/v1.1.1/Partitura-1.1.1-arm64.zip"
@@ -1501,7 +1501,7 @@
           "assets": [
             {
               "contentType": "application/zip",
-              "downloads": 4,
+              "downloads": 5,
               "name": "Cosmo-0.3.0.zip",
               "size": 495368,
               "url": "https://github.com/iamjason/scrapper-site/releases/download/v0.3.0/Cosmo-0.3.0.zip"
