@@ -11,7 +11,7 @@
         "assets": [
           {
             "contentType": "application/zip",
-            "downloads": 5,
+            "downloads": 7,
             "name": "Deku-0.2.39.zip",
             "size": 15847747,
             "url": "https://github.com/iamjason/deku-site/releases/download/v0.2.39/Deku-0.2.39.zip"
@@ -36,7 +36,7 @@
           "assets": [
             {
               "contentType": "application/zip",
-              "downloads": 5,
+              "downloads": 7,
               "name": "Deku-0.2.39.zip",
               "size": 15847747,
               "url": "https://github.com/iamjason/deku-site/releases/download/v0.2.39/Deku-0.2.39.zip"
@@ -773,7 +773,7 @@
         "assets": [
           {
             "contentType": "application/zip",
-            "downloads": 5,
+            "downloads": 6,
             "name": "Korok-0.3.4.zip",
             "size": 26883472,
             "url": "https://github.com/iamjason/korok-site/releases/download/v0.3.4/Korok-0.3.4.zip"
@@ -798,7 +798,7 @@
           "assets": [
             {
               "contentType": "application/zip",
-              "downloads": 5,
+              "downloads": 6,
               "name": "Korok-0.3.4.zip",
               "size": 26883472,
               "url": "https://github.com/iamjason/korok-site/releases/download/v0.3.4/Korok-0.3.4.zip"
@@ -960,7 +960,7 @@
           "assets": [
             {
               "contentType": "application/zip",
-              "downloads": 2,
+              "downloads": 3,
               "name": "Korok-0.1.2.zip",
               "size": 17467625,
               "url": "https://github.com/iamjason/korok-site/releases/download/v0.1.2/Korok-0.1.2.zip"
@@ -1451,7 +1451,7 @@
           "assets": [
             {
               "contentType": "application/zip",
-              "downloads": 9,
+              "downloads": 10,
               "name": "Scrapper-0.4.0.zip",
               "size": 6095546,
               "url": "https://github.com/iamjason/scrapper-site/releases/download/v0.4.0/Scrapper-0.4.0.zip"
@@ -1501,7 +1501,7 @@
           "assets": [
             {
               "contentType": "application/zip",
-              "downloads": 5,
+              "downloads": 6,
               "name": "Cosmo-0.3.0.zip",
               "size": 495368,
               "url": "https://github.com/iamjason/scrapper-site/releases/download/v0.3.0/Cosmo-0.3.0.zip"
