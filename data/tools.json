@@ -1552,6 +1552,39 @@
       "version": "v0.4.1"
     },
     {
+      "command": "sheikah-ink",
+      "docs": "https://iamjason.github.io/sheikah-ink-site/",
+      "icon": "https://iamjason.github.io/sheikah-ink-site/mark.svg",
+      "install": null,
+      "latestRelease": null,
+      "manifestOk": true,
+      "name": "Sheikah Ink",
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "readmeHtml": "<p dir=\"auto\"><a href=\"https://iamjason.github.io/sheikah-ink-site/\" rel=\"nofollow\">Open the QR code generator</a></p>\n<p dir=\"auto\">Design QR codes and check that they scan in your browser. Your QR content and uploaded images stay on your device. For offline use, download <a href=\"https://raw.githubusercontent.com/iamjason/sheikah-ink-site/main/index.html\" rel=\"nofollow\">the standalone HTML file</a> and open it in your browser.</p>\n<ol dir=\"auto\">\n<li>Replace the example URL or choose Text, Wi-Fi, Email, Phone, SMS, Contact, Location or Event in the content menu.</li>\n<li>Pick a preset or customize the pattern, corners, colors, logo and frame. The <strong>Colors</strong> tab accepts images for both the foreground and background.</li>\n<li>Check the scan indicator and choose <strong>Download</strong>. The name beside Sheikah Ink sets the filename on desktop. <strong>Copy</strong> places a 1024 px PNG on the clipboard when the browser allows it.</li>\n</ol>\n<div class=\"markdown-heading\" dir=\"auto\"><h2 class=\"heading-element\" dir=\"auto\">Shapes and presets</h2></div>\n<p dir=\"auto\">The Hyrule collection includes eight designs. The default uses a Triforce center. Triforce, Rupee, Crest, Pixel heart, Fairy and Sword are available as both patterns and logos.</p>\n<ul dir=\"auto\">\n<li><strong>View all 40</strong> opens the preset gallery. Choose one to switch the quick picks to its collection.</li>\n<li><strong>Shapes</strong> offers 30 patterns, 12 corner frames and 12 corner centers. Use <strong>Adjust</strong> beside each heading to tune size, rotation, roundness or thickness where applicable.</li>\n<li><strong>Draw</strong> turns a 9 × 9 grid into a repeating pattern. Tap or drag to fill cells, then start a stroke on a filled cell to erase. <strong>Mirror</strong> reflects strokes left to right. <strong>Random</strong> creates a new drawing. The middle nine cells stay solid so each mark retains a readable center.</li>\n<li>The sliders beside <strong>Shuffle</strong> let you choose <strong>Subtle</strong>, <strong>Mixed</strong> or <strong>Bold</strong>. Uncheck anything you want to keep, such as <strong>Pattern</strong> to keep your drawing. Uploaded artwork is retained. With scan checking enabled, Shuffle tries up to six combinations and keeps your existing design if none passes. Undo restores the previous design.</li>\n</ul>\n<div class=\"markdown-heading\" dir=\"auto\"><h2 class=\"heading-element\" dir=\"auto\">Export</h2></div>\n<markdown-accessiblity-table><table>\n<thead>\n<tr>\n<th>Format</th>\n<th>Use</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>SVG</td>\n<td>Vector patterns, built-in logos and frames for printing and editing. Uploaded artwork is embedded as PNG.</td>\n</tr>\n<tr>\n<td>PNG</td>\n<td>Lossless raster output with optional transparency.</td>\n</tr>\n<tr>\n<td>JPEG</td>\n<td>Raster output with transparent areas filled white.</td>\n</tr>\n<tr>\n<td>WebP</td>\n<td>Raster output with optional transparency, in browsers with WebP encoding.</td>\n</tr>\n</tbody>\n</table></markdown-accessiblity-table>\n<p dir=\"auto\">Raster sizes range from 512 to 4096 pixels per side. Uploaded images can be up to 10 MB and are resized to fit within 1600 × 1600 pixels. Animated uploads use a still frame.</p>\n<p dir=\"auto\">The scan check decodes a rendering and compares it with your content. Transparent areas are checked against white. Test the final size and background with a phone before printing. When a scan fails, try a smaller logo, stronger contrast or the classic preset. Advanced settings include error correction and the quiet zone around the code.</p>\n<p dir=\"auto\">Designs live in the current tab. Download before reloading. Anyone who scans a Wi-Fi code can read its credentials.</p>\n<p dir=\"auto\">Built with qrcode and jsQR. <a href=\"https://github.com/iamjason/sheikah-ink-site/blob/main/LICENSES.txt\">Third-party licenses</a>.</p>",
+      "releases": [],
+      "repo": {
+        "archived": false,
+        "description": "Creates custom QR codes with logos, gradients and hand-drawn shapes, then checks that they scan.",
+        "full_name": "iamjason/sheikah-ink-site",
+        "html_url": "https://github.com/iamjason/sheikah-ink-site",
+        "issues_url": "https://github.com/iamjason/sheikah-ink-site/issues",
+        "language": "JavaScript",
+        "stars": 0,
+        "topics": [
+          "hyrule-tool",
+          "qr-code"
+        ]
+      },
+      "status": "beta",
+      "tagline": "Creates custom QR codes with logos, gradients and hand-drawn shapes, then checks that they scan.",
+      "updatedAt": "2026-12-21T19:49:34Z",
+      "version": null
+    },
+    {
       "command": "sic",
       "docs": "https://iamjason.github.io/sic-site/",
       "icon": "https://iamjason.github.io/sic-site/assets/icon.png",
