@@ -1501,7 +1501,7 @@
           "assets": [
             {
               "contentType": "application/zip",
-              "downloads": 6,
+              "downloads": 8,
               "name": "Cosmo-0.3.0.zip",
               "size": 495368,
               "url": "https://github.com/iamjason/scrapper-site/releases/download/v0.3.0/Cosmo-0.3.0.zip"
